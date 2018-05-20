@@ -10,8 +10,6 @@ Instalar o JDK SE (Standard Edition, Versão encontrada em 20/05/2018 = Java SE 
 
 * Importante: Anote o diretório de instalação do JDK para uso posterior
 
-### Configuração da variável de ambiente JAVA_HOME
-
 ## Python
 
 Instalar o Python 2 (Versão em 20/05/2018 = 2.7.15) => <https://www.python.org/downloads/>
@@ -43,7 +41,6 @@ Instalar o Android Studio (Versão em 20/05/2018 = 3.1.2) => <https://developer.
 * Anote o diretório da instalação do Android SDK.
 * Ao término da instalação, desmarque o checkbox que inicia o Android Studio automaticamente.
 
-
 ## React Native
 
 No console, utilize o npm para instalar o React Native CLI
@@ -60,7 +57,31 @@ updated 3 packages in 7.62s
 
 Ao abrir o Android Studio, acesse o menu Configure, opção SDK Manager.
 
+![Android Studio SDK Manager](https://github.com/SoftwareColaborativo/Equipe_New-project/blob/master/wiki/setup_android_studio_sdk.png)
 
+É recomendável instalar a última ou as últimas 3 versões da SDK. Para o desenvolvimento final também é importante se ater ao público alvo. Ao usar apenas as últimas versões do Android, o APP pode ficar restrito e não rodar em dispositivos com versões muito antigas, como a 4.4.
 
+![Android Studio SDK Manager](https://github.com/SoftwareColaborativo/Equipe_New-project/blob/master/wiki/setup_android_studio_sdk_2.png)
 
+![Android Studio SDK Manager](https://github.com/SoftwareColaborativo/Equipe_New-project/blob/master/wiki/setup_android_studio_sdk_3.png)
 
+## Configuração das Variáveis de Ambiente
+
+### JAVA_HOME
+
+Defina uma variável de ambiente do Windows, com nome JAVA_HOME e conteúdo o caminho do JDK.
+No meu sistema:
+
+~~~~
+JAVA_HOME=C:\Program Files\Java\jdk-9.0.1
+~~~~
+
+### PATH
+
+Quando você instalou o Android Studio, deve ter guardado o caminho de instalação do SDK.
+
+Verifique que a pasta onde o SDK foi instalado contém uma subpasta platform-tools.
+
+O caminho padrão é C:\Users\<seu usuário>\AppData\Local\Android\SDK
+
+Adicione esta pasta a variável PATH, lembrando que os caminhos nessa variável são separados por ; então apenas adicione seu caminho C:\Users\<seu usuário>\AppData\Local\Android\SDK\platform-tools ao final de PATH.
